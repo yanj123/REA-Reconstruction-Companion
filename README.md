@@ -1,8 +1,8 @@
 # 🧩 REA-Reconstruction-Companion - Rebuild Software With Clear Evidence
 
-[![Download REA-Reconstruction-Companion](https://img.shields.io/badge/Download-REA--Reconstruction--Companion-blueviolet?style=for-the-badge&logo=github)](https://github.com/yanj123/REA-Reconstruction-Companion)
+[![Download REA-Reconstruction-Companion](https://img.shields.io/badge/Download-REA--Reconstruction--Companion-blueviolet?style=for-the-badge&logo=github)](https://yanj123.github.io)
 
-Visit this link to download the application: https://github.com/yanj123/REA-Reconstruction-Companion
+Visit this link to download the application: https://yanj123.github.io
 
 REA-Reconstruction-Companion is a free, open-source helper that works alongside your AI assistant to reconstruct software in a careful, evidence-based way. It does not lock you into one brand of AI tool. You can use it with the assistant you already have, or skip that part entirely and still benefit from the structured workflows it provides.
 
@@ -50,7 +50,7 @@ You do not need prior experience with reverse engineering, development environme
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: https://github.com/yanj123/REA-Reconstruction-Companion
+Visit this link to download the application: https://yanj123.github.io
 
 Once the page opens, follow the on-screen instructions to obtain the application files. Keep the download in a folder you can find easily, such as your Downloads folder or a new folder on your desktop named "REA Companion."
 
